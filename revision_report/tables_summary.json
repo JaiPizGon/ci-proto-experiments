@@ -1,0 +1,32 @@
+{
+ "ltsf": {
+  "L2048_strict_wins": 3,
+  "L2048_ties": 0,
+  "n_cells": 36
+ },
+ "fev_tab": {
+  "rows": 10
+ },
+ "e2_tab": {
+  "models": 9
+ },
+ "e3_tabs": {
+  "hourly_ci_first": 6,
+  "hourly_ci_in_mcs": 8
+ },
+ "e4_tab": {
+  "rows": 12
+ },
+ "e5_tab": {
+  "rows": 6
+ },
+ "prob_tab": {
+  "mcs_sources": 26
+ },
+ "e8_tab": {
+  "rows": 4
+ },
+ "e6_tab": {
+  "rows": 4
+ }
+}

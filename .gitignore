@@ -1,0 +1,16 @@
+# environments
+.venv/
+envs/*/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# large / generated
+data/
+results/
+results_smoke/
+lightning_logs/
+*.zip
+results_summary.tar.gz
+# unsubmitted manuscript
+paper/
+

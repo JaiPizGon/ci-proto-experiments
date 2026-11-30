@@ -1,0 +1,248 @@
+{
+ "revision": "2026-11-29",
+ "git": {
+  "commit": "de025969577bf271c85f79c7bd9a2a0fc6ae6c7d",
+  "dirty": true,
+  "patch_sha256": "8ed5a7d8108b620613f3eebc04ea6800f371dd6a001247179b3d7fa5a8e9504d",
+  "untracked": [
+   "PROVENANCE.md",
+   "revision_report/code_equivalence.csv",
+   "revision_report/code_provenance.csv",
+   "revision_report/data_hashes.csv",
+   "revision_report/e7_ember_vintage_matched.csv",
+   "revision_report/revision_inventory.csv.gz",
+   "scripts/audit_provenance.py"
+  ]
+ },
+ "locks": {
+  "uv.lock": "2508423bf34ce591f16548cfa42f9d5cf245377be55ec6b3f0d0bbae22a78f9e",
+  "envs/moirai/uv.lock": "6f42500f19c38eca2e2f81e94eb1bc2c78b4f8ff0e725cab6d07a281f4239d17",
+  "envs/gifteval/uv.lock": "8a479aa11513ac9f86bdda7b58c8f35642864719d807379a2027f06ee359b011"
+ },
+ "environment": {
+  "python": "3.12.3",
+  "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "host": "ICAI-JPIZARROSO",
+  "numpy": "2.5.4",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "cudnn": 92400,
+  "driver": "610.78, 8188 MiB",
+  "pkg:continuousintelligence": "0.1.1",
+  "pkg:chronos-forecasting": "2.3.2",
+  "pkg:timesfm": "3.0.2",
+  "pkg:tirex-ts": "1.4.2",
+  "pkg:statsforecast": "2.0.1",
+  "pkg:neuralforecast": "3.3.1",
+  "pkg:pandas": "3.1.1",
+  "pkg:scipy": "1.18.1",
+  "pkg:huggingface-hub": "2.4.0"
+ },
+ "analysis_version": "revision-2026-11-29.1",
+ "historical_root": "/home/jpizarroso/ci-proto-experiments/results",
+ "corrected_root": "/home/jpizarroso/ci-proto-experiments/results_revision_20261129",
+ "inputs_by_task": {
+  "e2": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E2_leakage_control/full/metrics.parquet",
+    "sha256": "5c6c51d0712eca4ea250d8ae2ba779c2c36072b680d4a80d457b5aed5cbaa6b1",
+    "bytes": 41315005
+   }
+  ],
+  "e7": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E7_ablations_robustness/full/metrics.parquet",
+    "sha256": "aa1ece33d5b959af114dafd2affbb551ac5ef90fddcd5c3b5804a6f41ebb75a2",
+    "bytes": 9220038
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E7_ablations_robustness/full/metrics.parquet",
+    "sha256": "aa1ece33d5b959af114dafd2affbb551ac5ef90fddcd5c3b5804a6f41ebb75a2",
+    "bytes": 9220038
+   }
+  ],
+  "e3": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E3_electricity_prices/full/forecasts_daily.parquet",
+    "sha256": "dc08241290ae7834ff08519429ff67891fd3f2e89d09fffdaaccf8e0b95f29ac",
+    "bytes": 598969979
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E3_electricity_prices/full/selected_context_daily.csv"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E3_electricity_prices/full/forecasts_DE.parquet",
+    "sha256": "6246879984bba4e69f9ca6ebc0fdfa826f25fb54a15d9b08c8edabbb9bb7a308",
+    "bytes": 56098884
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E3_electricity_prices/full/selected_context_DE.csv"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E3_electricity_prices/full/forecasts_GB.parquet",
+    "sha256": "202eb00ff20210e27cd0efd093a076c7d7d84bce5ed4b56a53eada60382351e4",
+    "bytes": 63126474
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E3_electricity_prices/full/selected_context_GB.csv"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E3_electricity_prices/full/forecasts_ES.parquet",
+    "sha256": "6451e855c325d2a0b7498852e1a5e160d808398524cf750d7080784352cc14ac",
+    "bytes": 58294315
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E3_electricity_prices/full/selected_context_ES.csv"
+   }
+  ],
+  "calibration": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E2_leakage_control/full/prospective_forecasts.parquet",
+    "sha256": "5567236e5c2e1580144a4904dd7d6d4db59d3eee6fe615790b76fc7d6dba7513",
+    "bytes": 35954457
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E9_volatility/full/forecasts.parquet",
+    "sha256": "9e7d86cfe4e3f44a3ae94f3b3bafe0ee6191be4d9d84091c82c71fb1876e37f2",
+    "bytes": 10148267
+   }
+  ],
+  "dependence": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E2_leakage_control/full/prospective_forecasts.parquet",
+    "sha256": "5567236e5c2e1580144a4904dd7d6d4db59d3eee6fe615790b76fc7d6dba7513",
+    "bytes": 35954457
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E9_volatility/full/forecasts.parquet",
+    "sha256": "9e7d86cfe4e3f44a3ae94f3b3bafe0ee6191be4d9d84091c82c71fb1876e37f2",
+    "bytes": 10148267
+   }
+  ],
+  "e4": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E4_covariates_calendar/full/metrics.parquet",
+    "sha256": "c88a383fc1f87c16bc757d00eb8c25bc3acd104dfcc5cbf124e9cb87f4cc55bc",
+    "bytes": 5310773
+   }
+  ],
+  "fev": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E1_general_benchmarks/full/fev/chronos-2.csv",
+    "sha256": "465f1c5160f54a14c1902220635b6155a6357197500db5346e66162ce884c265"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E1_general_benchmarks/full/fev/ci-proto-cohort.csv",
+    "sha256": "f1d242ab7f38151a391e8afac17ee2e3b8a3939d3628d0cc2e34bfe6613745b1"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E1_general_benchmarks/full/fev/ci-proto.csv",
+    "sha256": "b9f68f1e0187632af626b67d883f66e6605c6851ade26210d7a9fafd663be140"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E1_general_benchmarks/full/fev/moirai-2.csv",
+    "sha256": "e8262cf02f00c33767123acde9be675665341993d6e36c661808b526ab474bbb"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E1_general_benchmarks/full/fev/timesfm-2.5.csv",
+    "sha256": "4601c8c5bce8ae9bf842c4aedeb333817e5a07fd51d0a7659c2cc33dc6ec62d3"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E1_general_benchmarks/full/fev/timesfm-3.csv",
+    "sha256": "0627f842db1f40952ac89764394840fee8596ba1c309450b1c5058209bf282fd"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E1_general_benchmarks/full/fev/tirex-2.csv",
+    "sha256": "d2ecb127e32ca3e27913ad5150b2b68b1a82b766370ee36a0fd4543ad45fa7d9"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E1_general_benchmarks/full/fev/tirex.csv",
+    "sha256": "aa615f8b66b8399704039f276b246a622659161f75e730e8f8f3e703a5491981"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E1_general_benchmarks/full/ltsf_zero_shot.csv",
+    "sha256": "7b50229c8f29c4db5846270aaa69de056adea93abcb8738685d0c05f3e63b374",
+    "bytes": 88124
+   }
+  ],
+  "e9": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E9_volatility/full/forecasts.parquet",
+    "sha256": "9e7d86cfe4e3f44a3ae94f3b3bafe0ee6191be4d9d84091c82c71fb1876e37f2",
+    "bytes": 10148267
+   }
+  ],
+  "e5": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E5_context_scaling/full/context_scaling.csv"
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E5_context_scaling/full/regime_breaks.csv",
+    "sha256": "e2d27e8974d2fe4b89adb08acf0154c273a06987a704563eebb1b0757587f17c",
+    "bytes": 6506785
+   }
+  ],
+  "e6": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E6_data_scarcity/full/lead_metrics.parquet",
+    "sha256": "a568dc7abe61805b1501bd9b053e846ca0ca9303b36606013ebaae4a17985a3a",
+    "bytes": 315654
+   }
+  ],
+  "e8": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E8_efficiency/full/efficiency.csv"
+   }
+  ],
+  "inventory": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E2_leakage_control/full/metrics.parquet",
+    "sha256": "5c6c51d0712eca4ea250d8ae2ba779c2c36072b680d4a80d457b5aed5cbaa6b1",
+    "bytes": 41315005
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E3_electricity_prices/full/metrics_daily.parquet",
+    "sha256": "6a67f00acb02997bd400a13987f5c99f3cb8a55b7075e1d09ec0d56fbb09c551",
+    "bytes": 462857817
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E4_covariates_calendar/full/metrics.parquet",
+    "sha256": "c88a383fc1f87c16bc757d00eb8c25bc3acd104dfcc5cbf124e9cb87f4cc55bc",
+    "bytes": 5310773
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E7_ablations_robustness/full/metrics.parquet",
+    "sha256": "aa1ece33d5b959af114dafd2affbb551ac5ef90fddcd5c3b5804a6f41ebb75a2",
+    "bytes": 9220038
+   }
+  ],
+  "gift": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E10_gift_eval/full/our_results.csv"
+   }
+  ],
+  "tables": [],
+  "figures": [],
+  "report": [],
+  "e2x": [
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results/E2_leakage_control/full/metrics.parquet",
+    "sha256": "5c6c51d0712eca4ea250d8ae2ba779c2c36072b680d4a80d457b5aed5cbaa6b1",
+    "bytes": 41315005
+   },
+   {
+    "artifact": "/home/jpizarroso/ci-proto-experiments/results_revision_20261129/E2_leakage_control_extra_seeds/full/metrics.parquet",
+    "sha256": "e6026e632ddfd8e5a8ddede1d0c07bb74cdb2479e0d522c0a5c699b9610e1e1b",
+    "bytes": 41660271
+   }
+  ]
+ },
+ "new_run_manifests": [
+  "results_revision_20261129/E2_leakage_control_extra_seeds/full/manifest.json",
+  "results_revision_20261129/E4_covariates_calendar/full/manifest.json",
+  "results_revision_20261129/E5_context_scaling/full/manifest.json",
+  "results_revision_20261129/E6_data_scarcity/full/manifest.json",
+  "results_revision_20261129/E7_ablations_robustness/full/manifest.json"
+ ]
+}

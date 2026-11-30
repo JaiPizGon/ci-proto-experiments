@@ -1,0 +1,15 @@
+model,official_entry,universe,completed_local,failed_or_missing,matched_completed,median_ratio_local_over_official,geo_mean_ratio,share_within_2pct,spearman,benchmark,comparison,metric,n_matched,median_ratio,share_within_1pct,share_within_5pct
+Chronos-2,Chronos-2,100.0,98.0,2.0,98.0,1.0000000209903688,1.0077939498159727,0.7551020408163265,0.9972840120115523,fev-bench,,,,,,
+Moirai-2,Moirai-2.0,100.0,99.0,1.0,99.0,0.9999999999161546,1.000157804937156,0.8282828282828283,0.9982683982683983,fev-bench,,,,,,
+TiRex,TiRex,100.0,100.0,0.0,100.0,1.0000067725614172,1.0000411063644716,1.0,0.9999999999999999,fev-bench,,,,,,
+TiRex-2,TiRex-2,100.0,100.0,0.0,100.0,1.0000042557039805,1.0000166426469799,0.99,0.9999759975997599,fev-bench,,,,,,
+TimesFM-2.5,TimesFM-2.5,100.0,100.0,0.0,100.0,1.00000056074179,0.9994396344452907,0.99,0.99996399639964,fev-bench,,,,,,
+TimesFM-3,timesfm-3,100.0,100.0,0.0,100.0,1.0107059176744408,1.0630078169074413,0.54,0.9665526552655265,fev-bench,,,,,,
+ci-proto,ci-proto,100.0,98.0,2.0,98.0,1.0047644758241527,1.0218808396779282,0.6530612244897959,0.9952310821235709,fev-bench,,,,,,
+ci-proto[cohort],ci-proto,100.0,95.0,5.0,95.0,1.0011075558594975,1.0134337831991613,0.7578947368421053,0.9971584546472565,fev-bench,,,,,,
+,,,,,,,1.0230879444989402,,,GIFT-Eval,"generic NX-AI/TiRex-2, local exporter (multivariate kept, 32,768 cap, median rollout) vs official TiRex-2-Zeroshot",MASE,97.0,1.0046555118204523,0.16494845360824742,0.6185567010309279
+,,,,,,,1.047167858597164,,,GIFT-Eval,"generic NX-AI/TiRex-2, local exporter (multivariate kept, 32,768 cap, median rollout) vs official TiRex-2-Zeroshot",CRPS,97.0,1.0230155363679094,0.18556701030927836,0.4845360824742268
+,,,,,,,1.0,,,GIFT-Eval,local Seasonal Naive vs official Seasonal_Naive,MASE,97.0,1.0,1.0,1.0
+,,,,,,,0.8172097729159252,,,GIFT-Eval,local Seasonal Naive vs official Seasonal_Naive,CRPS,97.0,0.8861458355062383,0.10309278350515463,0.25773195876288657
+,,,,,,,0.9995755942475562,,,GIFT-Eval,"matched: NX-AI/TiRex-2-gifteval-zs @c94872d, official recipe tirex-2@e45ec10, univariate eval vs official TiRex-2-Zeroshot",MASE,97.0,0.9998969348442567,0.979381443298969,1.0
+,,,,,,,0.999189527380962,,,GIFT-Eval,"matched: NX-AI/TiRex-2-gifteval-zs @c94872d, official recipe tirex-2@e45ec10, univariate eval vs official TiRex-2-Zeroshot",CRPS,97.0,0.9998711881312498,0.9690721649484536,1.0
