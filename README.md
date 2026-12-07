@@ -65,7 +65,7 @@ To run everything on a new machine in one resumable script, use `bash run_all.sh
 ```sh
 git clone https://github.com/JaiPizGon/ci-proto-experiments.git
 cd ci-proto-experiments
-git checkout master
+git checkout v1.0.0   # the release that produced the reported results
 
 uv sync --extra chronos --extra stats --extra fm --extra bench --extra neural
 
@@ -94,9 +94,9 @@ scripts/prepare_gifteval.sh
 The preparation procedure downloads and prepares the datasets used across the experimental suite.
 
 - E10 downloads the official GIFT-Eval leaderboard tables into `data/gift_results/`.
-- The official fev-bench tables are not downloaded automatically. Copy the per-model CSV files published in [`autogluon/fev`](https://github.com/autogluon/fev) into `data/fev_results/` before the analysis step.
+- The official fev-bench tables (`autogluon/fev@da88751`) are downloaded by `bash run_all.sh data`. Without it, copy the per-model CSV files of `benchmarks/fev_bench/results/` at that commit into `data/fev_results/` before the analysis step.
 
-**Moving data sources.** Ember prices and official benchmark leaderboards may be revised over time. The reported experiments used one download of every source, made on 2026-12-01 (Ember daily prices up to 2026-11-28). [`reference_results/data_sha256.txt`](reference_results/data_sha256.txt) records the SHA-256 hash of every input file.
+**Moving data sources.** Ember prices and official benchmark leaderboards may be revised over time. The reported experiments used one download of every source, made on 2026-12-01 (Ember daily prices up to 2026-11-28). Sources with versions (GIFT-Eval, fev-bench, ETT, Time-Series-Library, Solar) are pinned to the files the run used; Ember and FRED serve only current data. `bash run_all.sh data` writes `results/report/data_vs_reference.txt`, listing which inputs differ from the run's. [`reference_results/data_sha256.txt`](reference_results/data_sha256.txt) records the SHA-256 hash of every input file.
 
 These files are not distributed. Using newer downloads may therefore produce differences in E2B, E3, E7, E9 and the leaderboard ranks.
 

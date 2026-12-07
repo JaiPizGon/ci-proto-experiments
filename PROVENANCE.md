@@ -21,9 +21,20 @@ All reported values come from one run of `bash run_all.sh all`. Its full record 
 **Code.** The snapshot tree equals this repository's code plus 85 files of an earlier version that were present in the run
 folder (`revision/`, `revision_report/`, `analysis/revision/`, older `scripts/`, `configs/revision_v1.yaml`,
 `analysis/reanalyze.py`, `docs/PROTOCOL_CHANGES.md`, `docs/RESULTS.html`) and two executable-bit changes. None of those files
-is called by `run_all.sh`, `run_paper.sh` or `analysis/run_analysis.py`. All code and configuration files are identical; since
-the run, only the documentation, `.gitignore` and `reference_results/` have changed. The snapshot is kept by the author as a
-git bundle (`ci-proto-code.bundle`).
+is called by `run_all.sh`, `run_paper.sh` or `analysis/run_analysis.py`. The snapshot is kept by the author as a git bundle
+(`ci-proto-code.bundle`).
+
+**Changes since the run.** None changes an input or a computation:
+
+- Download addresses that pointed to moving branches are pinned to fixed commits, chosen so that the files are the ones the run
+  used: the official GIFT-Eval result tables (`gift-eval@40124b1`, all 17 files identical by SHA-256), the fev-bench task list
+  (`autogluon/fev@da88751`; `tasks.yaml` unchanged since 2025-10-01), ETT (`ETDataset@450ea77`), the Time-Series-Library files
+  (Hub revision `2b66e59`) and Solar (`d5be4e8`). The ETT and Time-Series-Library files were checked by SHA-256 against the
+  run's inputs; the upstream histories of all of them end before the run.
+- `run_all.sh data` compares the downloaded inputs with the run's hashes and writes `results/report/data_vs_reference.txt`.
+- Documentation, `.gitignore`, `CITATION.cff` and `reference_results/`.
+
+Every other code and configuration file is identical to the snapshot.
 
 ## Models
 
@@ -38,10 +49,13 @@ All inputs were downloaded once, on 2026-12-01, before the first experiment, and
 read the same files.
 
 - The Ember daily prices end on 2026-11-28 (E2B post-release window 2026-11-13 to 28).
-- The GIFT-Eval data are pinned to Hub revision `3084173`, and the official fev-bench tables to `autogluon/fev@da88751`.
-- The fev-bench task list and the official GIFT-Eval result tables are read from their projects' current versions.
+- Pinned to fixed versions: the GIFT-Eval data (Hub revision `3084173`), the official GIFT-Eval result tables
+  (`gift-eval@40124b1`), the official fev-bench tables and task list (`autogluon/fev@da88751`), ETT, the Time-Series-Library
+  files and Solar. A new download of these gives the same files.
+- Not pinnable: Ember (daily and hourly prices) and FRED serve only their current data, and the UCI and OpenML files have no
+  version; `run_all.sh data` reports which inputs differ from the run's (`results/report/data_vs_reference.txt`).
 
-Ember, FRED and the leaderboards change over time, so a new download can shift E2B, E3, E7, E9 and the leaderboard ranks.
+Ember and FRED change over time, so a new download can shift E2B, E3, E7 and E9.
 Saved forecasts, checkpoints and the downloaded files are archived by the author and not distributed.
 
 ## Reproducibility
