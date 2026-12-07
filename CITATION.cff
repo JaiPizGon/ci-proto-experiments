@@ -8,4 +8,5 @@ authors:
     affiliation: "Universidad Pontificia Comillas"
 repository-code: "https://github.com/JaiPizGon/ci-proto-experiments"
 license: MIT
-date-released: "2026-11-30"
+version: "1.0.0"
+date-released: "2026-12-08"

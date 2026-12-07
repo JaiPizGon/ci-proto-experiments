@@ -29,7 +29,8 @@ LTSF_FILES = {"ETTh1": ("ETTh1.csv", "h"), "ETTh2": ("ETTh2.csv", "h"), "ETTm1":
               "Weather": ("weather.csv", "10min"), "Traffic": ("traffic.csv", "h"),
               "Exchange": ("exchange_rate.csv", "D"), "Solar": ("solar_AL.csv", "10min")}
 LTSF_LARGE = {"Electricity", "Weather", "Traffic", "Exchange", "Solar"}  # E1 part "ltsf_large"; ETT = "ltsf"
-FEV_BASE = "https://raw.githubusercontent.com/autogluon/fev/main/benchmarks/fev_bench/"
+# fev-bench task definitions, pinned to the commit of the official tables (tasks.yaml unchanged since 2025-10-01)
+FEV_BASE = "https://raw.githubusercontent.com/autogluon/fev/da887512f1f80777b5f557a34abe73142b15fbaa/benchmarks/fev_bench/"
 
 
 def ltsf_borders(name: str, n: int, seq_len: int) -> tuple[int, int, int, int]:

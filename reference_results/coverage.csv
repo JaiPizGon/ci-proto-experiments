@@ -845,5 +845,5 @@ E5_context_scaling,TimesFM-2.5,,,16,,,,,60.0,0.0,0.0
 E5_context_scaling,TimesFM-2.5,,,0,,,,,1440.0,16.0,0.0
 E5_context_scaling,TimesFM-3,,,16,,,,,60.0,0.0,0.0
 E5_context_scaling,TimesFM-3,,,16,,,,,1440.0,0.0,0.0
-E5_context_scaling,ci-proto,,,14,,,,,60.0,1.0,1.0
-E5_context_scaling,ci-proto,,,14,,,,,1440.0,1.0,1.0
+E5_context_scaling,ci-proto,,,13,,,,,60.0,1.0,2.0
+E5_context_scaling,ci-proto,,,13,,,,,1440.0,1.0,2.0

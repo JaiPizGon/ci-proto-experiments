@@ -34,7 +34,8 @@ OFFICIAL = {"Seasonal_Naive": "Seasonal_Naive", "Chronos-2": "Chronos-2", "Times
             "Naive": "Naive", "Auto_ETS": "Auto_ETS", "Auto_Theta": "Auto_Theta", "Auto_Arima": "Auto_Arima",
             "N-BEATS": "N-BEATS", "PatchTST": "PatchTST", "Toto-2.0-313m": "Toto-2.0-313m",
             "Sundial": "sundial_base_128m", "TabPFN-TS": "TabPFN-TS", "Chronos-Bolt": "chronos_bolt_base"}
-RAW = "https://raw.githubusercontent.com/SalesforceAIResearch/gift-eval/main/results/{}/all_results.csv"
+# official result tables, pinned to the commit whose files the reported run used (identical by SHA-256)
+RAW = "https://raw.githubusercontent.com/SalesforceAIResearch/gift-eval/40124b11a577684c4dc9293cc00dbd5265d9d0a1/results/{}/all_results.csv"
 
 
 def worker(*args: str, data_dir: Path) -> str:

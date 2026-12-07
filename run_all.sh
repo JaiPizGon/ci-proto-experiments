@@ -85,9 +85,21 @@ data() {
     fi
     find data -type f -not -path 'data/gift_eval/.cache/*' -not -path 'data/gift_eval_cache/*' -not -path 'data/gift_results/*' \
       -print0 | sort -z | xargs -0 sha256sum > "$RES/report/data_sha256.txt"
+    compare_inputs
     touch "$STATE/data"
   fi
   say "data ready"
+}
+
+compare_inputs() {  # which downloaded inputs differ from those of the reported run (reference_results/data_sha256.txt)
+  local ref=reference_results/data_sha256.txt out=$RES/report/data_vs_reference.txt
+  [ -f "$ref" ] || return 0
+  awk 'NR == FNR { ref[$2] = $1; next }
+       { seen[$2] = 1; if (!($2 in ref)) new++; else if (ref[$2] == $1) same++; else { diff++; print "differs: " $2 } }
+       END { for (f in ref) if (!(f in seen)) { miss++; print "missing: " f }
+             printf "summary: %d identical, %d different, %d missing, %d not in the reported run\n", same, diff, miss, new }' \
+    "$ref" "$RES/report/data_sha256.txt" > "$out"
+  say "inputs vs reported run: $(tail -1 "$out" | sed 's/^summary: //') (details: $out)"
 }
 
 record() {
@@ -105,6 +117,7 @@ record() {
     echo "| PYTORCH_CUDA_ALLOC_CONF | $PYTORCH_CUDA_ALLOC_CONF |"
     echo "| Results | $RES/<experiment>/full/, tables in $RES/report/ |"
     echo "| Input hashes | $RES/report/data_sha256.txt |"
+    [ -f "$RES/report/data_vs_reference.txt" ] && echo "| Inputs vs reported run | $(tail -1 "$RES/report/data_vs_reference.txt" | sed 's/^summary: //') |"
     echo "| fev-bench tables | autogluon/fev@$FEV_COMMIT |"
     echo; echo "| Stage | Status | Attempts |"; echo "|---|---|---|"
     for s in "${STAGES[@]}"; do

@@ -15,7 +15,7 @@ The evaluation includes **ci-proto** ([Continuous Intelligence](https://github.c
 
 The experimental design draws on protocols previously published in Q1 journals and established time-series forecasting benchmarks. This allows the evaluated models to be compared under consistent conditions and, where appropriate, against published results.
 
-Complete experimental execution was performed on a single laptop, from beginning to end. This includes environment configuration, dependency installation, dataset acquisition, model downloads, GPU inference, all ten experiments (E1–E10), control runs, statistical analysis, and final figure and report generation. No reported experiment required transferring execution to a separate workstation, computing server or cloud-computing environment.
+The complete experimental execution was performed on a single computer, from beginning to end, in one run of `run_all.sh`. This includes environment configuration, dependency installation, dataset acquisition, model downloads, GPU inference, all ten experiments (E1–E10), control runs, statistical analysis, and final figure and report generation. No reported experiment required transferring execution to a separate workstation, computing server or cloud-computing environment.
 
 The full rationale, literature review, experimental design and analysis plan are documented in the project document *"ci-proto paper — experimental protocol grounded in Q1 literature"*.
 
@@ -39,14 +39,14 @@ The full rationale, literature review, experimental design and analysis plan are
 
 The reported values are in [`docs/RESULTS.md`](docs/RESULTS.md), and their compact tables in [`reference_results/`](reference_results). The workflow below (E1–E10, their control runs and one analysis) writes a single `results/` directory. Results are expected to reproduce approximately, not bit for bit; [`PROVENANCE.md`](PROVENANCE.md) lists what is known about the reported values and their limits.
 
-The entire experimental workflow was executed locally on the same laptop, using its NVIDIA GPU throughout the study. The commands and configurations documented in this README describe the experimental procedure and provide the basis for independent reproduction.
+The entire experimental workflow was executed locally on the same computer, using its NVIDIA GPU throughout the study. The commands and configurations documented in this README describe the experimental procedure and provide the basis for independent reproduction.
 
 The original downloaded Ember files and saved model outputs are not distributed in this repository (see [`PROVENANCE.md`](PROVENANCE.md)). Consequently, a fresh reproduction requires downloading the external datasets and model weights and executing the experiments again.
 
 > [!IMPORTANT]
 > Expect days of computation for a complete reproduction. The full protocol involves inference across multiple forecasting model families, including pretrained foundation models. Execution time depends on the hardware, GPU memory, model configurations and dataset availability.
 
-The reported study was completed on an 8 GB NVIDIA RTX 4070 Laptop GPU. The execution scripts support checkpoint-based resumption, allowing interrupted experiments to continue without unnecessarily repeating completed computations.
+The reported study was completed on an NVIDIA GeForce RTX 4070 Ti (12 GB) under Ubuntu, in about three days of inference. The execution scripts support checkpoint-based resumption, allowing interrupted experiments to continue without unnecessarily repeating completed computations.
 
 Commands are run from the repository root.
 
@@ -54,7 +54,7 @@ To run everything on a new machine in one resumable script, use `bash run_all.sh
 
 ### 0. Requirements
 
-- Linux (tested on Ubuntu under WSL2) with an NVIDIA GPU. The complete reported study was executed on a laptop equipped with an 8 GB NVIDIA RTX 4070 Laptop GPU. A larger GPU may reduce execution time.
+- Linux (tested on Ubuntu; WSL2 also works) with an NVIDIA GPU and driver 580 or newer (CUDA 13). The reported study was executed on an NVIDIA GeForce RTX 4070 Ti (12 GB) under Ubuntu. With 8 GB, some long-context cells run out of memory.
 - `uv` ≥ 0.7 and Git.
 - Approximately 15 GB of disk space for data, plus additional space for model weights and experimental outputs.
 - Internet access to Hugging Face, GitHub, Ember, UCI, OpenML and FRED.
@@ -65,7 +65,7 @@ To run everything on a new machine in one resumable script, use `bash run_all.sh
 ```sh
 git clone https://github.com/JaiPizGon/ci-proto-experiments.git
 cd ci-proto-experiments
-git checkout master
+git checkout v1.0.0   # the release that produced the reported results
 
 uv sync --extra chronos --extra stats --extra fm --extra bench --extra neural
 
@@ -94,11 +94,11 @@ scripts/prepare_gifteval.sh
 The preparation procedure downloads and prepares the datasets used across the experimental suite.
 
 - E10 downloads the official GIFT-Eval leaderboard tables into `data/gift_results/`.
-- The official fev-bench tables are not downloaded automatically. Copy the per-model CSV files published in [`autogluon/fev`](https://github.com/autogluon/fev) into `data/fev_results/` before the analysis step.
+- The official fev-bench tables (`autogluon/fev@da88751`) are downloaded by `bash run_all.sh data`. Without it, copy the per-model CSV files of `benchmarks/fev_bench/results/` at that commit into `data/fev_results/` before the analysis step.
 
-**Moving data sources.** Ember prices and official benchmark leaderboards may be revised over time. The reported experiments used two Ember daily downloads (2026-11-15 and 2026-11-26). [`PROVENANCE.md`](PROVENANCE.md) documents which experiments used each version, and [`reference_results/data_hashes.csv`](reference_results/data_hashes.csv) records the SHA-256 hashes of the available input files.
+**Moving data sources.** Ember prices and official benchmark leaderboards may be revised over time. The reported experiments used one download of every source, made on 2026-12-01 (Ember daily prices up to 2026-11-28). Sources with versions (GIFT-Eval, fev-bench, ETT, Time-Series-Library, Solar) are pinned to the files the run used; Ember and FRED serve only current data. `bash run_all.sh data` writes `results/report/data_vs_reference.txt`, listing which inputs differ from the run's. [`reference_results/data_sha256.txt`](reference_results/data_sha256.txt) records the SHA-256 hash of every input file.
 
-These original files are not distributed. Using newer downloads may therefore produce differences in E2B, E3 and E7.
+These files are not distributed. Using newer downloads may therefore produce differences in E2B, E3, E7, E9 and the leaderboard ranks.
 
 ### 3. Full execution: E1–E10 and control runs
 
@@ -124,7 +124,7 @@ To execute an individual experiment:
 
 Logs are stored in `results/logs/`.
 
-Under WSL, the control runs cap GPU memory to avoid slow transfers into host RAM, and E6 uses a smaller batch limit; `run_paper.sh` sets both. Run a single control with, for example, `./run_paper.sh full infer e06_matched` (also `e02_extra_seeds`, `e04_preorigin`, `e05_checkpoint_controls`, `e07_controls`, `e07_categorical`, `e10_tirex2_matched`).
+The control runs cap GPU memory (under WSL this avoids slow transfers into host RAM), and E6 uses a smaller batch limit; `run_paper.sh` sets both, on any system. Run a single control with, for example, `./run_paper.sh full infer e06_matched` (also `e02_extra_seeds`, `e04_preorigin`, `e05_checkpoint_controls`, `e07_controls`, `e07_categorical`, `e10_tirex2_matched`).
 
 ### 4. Statistical analysis and figures
 
@@ -146,7 +146,7 @@ The repository includes several mechanisms to support reproducibility and experi
 
 - **Manifests.** Every run writes a `manifest.json` containing the Git commit, lock hashes, package versions, GPU information, model files and their SHA-256 hashes, and per-cell execution status.
 - **Checkpoint fingerprints.** Checkpoints in `_ckpt/` contain fingerprints (`.meta.json`). If a fingerprint does not match, the checkpoint is moved to `_quarantine/` and recomputed.
-- **Numerical differences.** GPU inference is not guaranteed to be bit-exact across hardware architectures and drivers. Small numerical differences are expected. On the same machine, repeated E5 cells agreed to 1e-16, while a repeated E7 default differed by up to 0.2% in mean SQL.
+- **Numerical differences.** GPU inference is not guaranteed to be bit-exact across hardware architectures and drivers. Small numerical differences are expected. Within the reported run, the E5 cells computed twice (parts A and F) agree to 1.1e-4 MASE.
 
 ---
 
@@ -177,7 +177,7 @@ uv sync --extra chronos --extra stats --extra fm --extra bench --extra neural
 ./run_paper.sh full infer
 ```
 
-The smoke execution takes approximately 1–2 hours. The full protocol executes E1–E10 and may require several days on an 8 GB GPU.
+The smoke execution takes approximately 1–2 hours. The full protocol executes E1–E10 and took about three days on a 12 GB GPU.
 
 E10 runs the official GIFT-Eval splits and metrics in its own environment. The main runner prepares this environment through `scripts/prepare_gifteval.sh`.
 
@@ -208,7 +208,7 @@ powershell -ExecutionPolicy Bypass -File .\run_experiments.ps1
 > [!WARNING]
 > This reduced profile is **not** the protocol used to generate the reported publication results.
 
-The complete E1–E10 publication protocol, including the E3 hourly block, E9, E10, foundation-model inference, control runs and statistical analysis, was executed on the same laptop using the full commands documented above.
+The complete E1–E10 publication protocol, including the E3 hourly block, E9, E10, foundation-model inference, control runs and statistical analysis, was executed with `run_all.sh`, using the full commands documented above.
 
 The reduced laptop profile executes a smaller subset of E1–E8, with fewer origins, shorter contexts and fewer forecasting models. It is intended for development and quick validation rather than reproduction of the complete publication results. It does not execute E9 or E10 and skips the hourly block of E3.
 
@@ -404,9 +404,9 @@ Every run generates a `manifest.json` containing the configuration, package vers
 
 ## Execution environment and computational provenance
 
-All experiments reported in the study were executed on a single laptop, from initial setup to final results.
+All experiments reported in the study were executed on a single computer, from initial setup to final results.
 
-The laptop was used for:
+The computer was used for:
 
 - Initial repository setup and software environment installation.
 - Dataset acquisition and preprocessing.
@@ -417,7 +417,7 @@ The laptop was used for:
 - Statistical analysis and significance testing.
 - Generation of result tables, figures and reports.
 
-The reported hardware was an NVIDIA RTX 4070 Laptop GPU with 8 GB of VRAM, running Ubuntu under WSL2.
+The reported hardware was an NVIDIA GeForce RTX 4070 Ti with 12 GB of VRAM, driver 595.99, running Ubuntu (Linux 7.0). The run took place from 1 to 4 December 2026; its record is [`reference_results/RUN_RECORD.md`](reference_results/RUN_RECORD.md).
 
 No experiment contributing to the reported results was executed on a separate workstation, dedicated server or cloud-computing GPU instance.
 

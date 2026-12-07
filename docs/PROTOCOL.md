@@ -38,9 +38,9 @@ Analysis choices: [`ANALYSIS_NOTES.md`](ANALYSIS_NOTES.md).
 ## Horizons and failures
 
 - TiRex-2 outputs at most 320 steps. Longer horizons in E1 and E10 roll out with the median fed back.
-- WSL CUDA driver faults exit with code 75, and the runner restarts the process and resumes. Tasks that crash the driver
+- CUDA driver faults (seen under WSL2) exit with code 75, and the runner restarts the process and resumes. Tasks that crash the driver
   every time are listed in `_cuda_fatal_<model>.txt`, count as failures and are never hidden (fev imputes Seasonal Naive).
-- ci-proto with calendar inputs at >= 1,048,576 steps runs out of memory on 8 GB (E5).
+- ci-proto with calendar inputs at >= 524,288 steps ran out of memory on the 12 GB GPU of the reported run (E5).
 - A missing model or dataset is an error in full runs; `--allow-missing` records it as `unsupported`.
 - Checkpoints are reused only when their fingerprint matches.
 

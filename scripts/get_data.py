@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
-ETT = "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/main/ETT-small/{}.csv"
+ETT = "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/450ea779973f463406e3c75e4ec154ebc1add6f5/ETT-small/{}.csv"
 SOURCES = {
     "ember": "https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_daily.csv",
     "ember_hourly": "https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_hourly.zip",
@@ -100,8 +100,8 @@ def get_ett() -> None:
     print("ltsf: ETT files present (Electricity/Weather/Traffic/Exchange/Solar: scripts/get_data.py ltsf_large)")
 
 
-TSLIB = "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/main/{}"
-SOLAR = "https://raw.githubusercontent.com/laiguokun/multivariate-time-series-data/master/solar-energy/solar_AL.txt.gz"
+TSLIB = "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/2b66e59ee19dac8f6f19fb5d4997f289fdfea357/{}"
+SOLAR = "https://raw.githubusercontent.com/laiguokun/multivariate-time-series-data/d5be4e85367f2033d1bd843a02e2dce4bb860efc/solar-energy/solar_AL.txt.gz"
 
 
 def get_ltsf_large() -> None:

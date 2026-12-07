@@ -1,0 +1,572 @@
+manifest,checkpoint,action,fingerprint,rows,cell
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_ETTh1,reused,3f9be52ad73f66aa3e622420,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_ETTh2,reused,a3bed3aebf0fa0d1a47975c0,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_ETTm1,reused,b1f8cf816482663c44378352,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_ETTm2,reused,c40b16a17a4d5845cd51e0f4,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_Electricity,reused,6d389034a9cb9bf53d79b432,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_Weather,reused,ceba2a01aef040f43c149fe4,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_Traffic,reused,9b2674da230fbfaa197fc2b3,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_Exchange,reused,f2668b109668bb3097b392e2,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_Solar,reused,56e0bdd2d68a7c444c66cb59,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_ETTh1,reused,a83f03b103915c3e6018b3ed,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_ETTh2,reused,83fb2bda8d60a17e9f9ebb09,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_ETTm1,reused,413fca90071644be4d53acc9,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_ETTm2,reused,083cb6550654aeca102c8730,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_Electricity,reused,e16607c46f1a6b1be1d36709,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_Weather,reused,56a7c443d49e780fc9a47dc6,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_Traffic,reused,2bd2c247364c5da15d366638,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_Exchange,reused,09cb11726c542b03e02b62b9,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_Solar,reused,f09314695bbd32738316ba9a,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_ETTh1,reused,777661e13ca69149d53ef2ca,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_ETTh2,reused,9666e105646da92f76bcc177,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_ETTm1,reused,0c11a2f5127ccabca195c09a,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_ETTm2,reused,2494341364c851312a4ed26e,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_Electricity,reused,cae8efbd27228cce513c2d4c,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_Weather,reused,43904e0ec82232d77c4ff057,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_Traffic,reused,d81a1dd479df956aa43be424,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_Exchange,reused,4b659854ab7d678c746bee5a,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_Solar,reused,8656e53c43039c002e40aef9,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_ETTh1,reused,ecc62c862aab2bf6d20f1363,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_ETTh2,reused,9a1aa66041e3c393c4a1e984,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_ETTm1,reused,7c9a62deff9ec6302785dd73,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_ETTm2,reused,923a3ce542df2d6d06ed6edf,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_Electricity,reused,6d46799d57bd9bdff98f385b,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_Weather,reused,e346c4a8ca14bc02e65ec450,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_Traffic,reused,6b02a03073a9ffa70bbe7ee3,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_Exchange,reused,5a813ee48b7a8a01261c8300,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_Solar,reused,0d171add1a61012fd312934a,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_ETTh1,reused,f62b4380475bd47be2cf0237,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_ETTh2,reused,4fb780e88648b6b218e8e89a,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_ETTm1,reused,bc2b9a1738fd81f8581fc5eb,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_ETTm2,reused,9a1dd068274a879c065be909,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_Electricity,reused,6498ae1f17191cbf29af3277,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_Weather,reused,a359d7f0a2e3bbe137a0e8da,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_Traffic,reused,829874985db301d1efb4ac3d,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_Exchange,reused,ee4c2d0ffe95b67d91816e2c,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_Solar,reused,864f933f6cb4ced65c7606cd,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_ETTh1,reused,6bcda37b4970103cbcede59d,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_ETTh2,reused,a44256460181c61caff79040,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_ETTm1,reused,c4d7198cf48706da6fcc531c,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_ETTm2,reused,196062026633a2bdf1970f18,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_Electricity,reused,1ac4260ae7318af2888914fd,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_Weather,reused,cd1d84b8ae26265ac43e23a6,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_Traffic,reused,0fa2c1ff19bb5a1869673d5e,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_Exchange,reused,a2b402f5c4635d039c052be3,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_Solar,reused,983fad3aff0aa97b3a1a3896,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_ETTh1,reused,2fdeaa5ea9e0e7f425eb89de,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_ETTh2,reused,2cbf8a5f9e851a8c021ac455,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_ETTm1,reused,c56723ffc3348b87ec73e943,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_ETTm2,reused,40234c2345c94fabfe533bd6,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_Electricity,reused,1a8752cd158a23653d7f4e1b,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_Weather,reused,b20376491dacbae5b37f133f,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_Traffic,reused,6dfabc5acb5d57cd55fa5576,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_Exchange,reused,a859339768b921cd0e96c8ae,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_Solar,reused,835f3122f172e1a5c87fab10,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_ETTh1,reused,7c30ea6401ec3681779dc992,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_ETTh2,reused,b1196aa793e7a6d0baf0cfe7,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_ETTm1,reused,70ce8e4f765bd553ad9e5919,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_ETTm2,reused,52472da4510311e9937a6d63,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_Electricity,reused,7c0a8b8b794233e462c0e22f,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_Weather,reused,65d59b1dd201f0c6686542f1,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_Traffic,reused,5f31bf949d8dfaf3f10f79b7,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_Exchange,reused,98fc692afab29edd5507faa7,,
+results/E1_general_benchmarks/full/manifest.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_Solar,reused,412ff83b83cb024d89a2041b,,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_ETTh1,computed,3f9be52ad73f66aa3e622420,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_ETTh2,computed,a3bed3aebf0fa0d1a47975c0,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_ETTm1,computed,b1f8cf816482663c44378352,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_ETTm2,computed,c40b16a17a4d5845cd51e0f4,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_Electricity,computed,6d389034a9cb9bf53d79b432,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_Weather,computed,ceba2a01aef040f43c149fe4,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_Traffic,computed,9b2674da230fbfaa197fc2b3,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_Exchange,computed,f2668b109668bb3097b392e2,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_ci-proto_Solar,computed,56e0bdd2d68a7c444c66cb59,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_ETTh1,computed,a83f03b103915c3e6018b3ed,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_ETTh2,computed,83fb2bda8d60a17e9f9ebb09,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_ETTm1,computed,413fca90071644be4d53acc9,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_ETTm2,computed,083cb6550654aeca102c8730,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_Electricity,computed,e16607c46f1a6b1be1d36709,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_Weather,computed,56a7c443d49e780fc9a47dc6,16.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_Traffic,computed,2bd2c247364c5da15d366638,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_Exchange,computed,09cb11726c542b03e02b62b9,16.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_chronos-2_Solar,computed,f09314695bbd32738316ba9a,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_ETTh1,computed,777661e13ca69149d53ef2ca,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_ETTh2,computed,9666e105646da92f76bcc177,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_ETTm1,computed,0c11a2f5127ccabca195c09a,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_ETTm2,computed,2494341364c851312a4ed26e,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_Electricity,computed,cae8efbd27228cce513c2d4c,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_Weather,computed,43904e0ec82232d77c4ff057,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_Traffic,computed,d81a1dd479df956aa43be424,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_Exchange,computed,4b659854ab7d678c746bee5a,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-3_Solar,computed,8656e53c43039c002e40aef9,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_ETTh1,computed,ecc62c862aab2bf6d20f1363,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_ETTh2,computed,9a1aa66041e3c393c4a1e984,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_ETTm1,computed,7c9a62deff9ec6302785dd73,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_ETTm2,computed,923a3ce542df2d6d06ed6edf,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_Electricity,computed,6d46799d57bd9bdff98f385b,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_Weather,computed,e346c4a8ca14bc02e65ec450,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_Traffic,computed,6b02a03073a9ffa70bbe7ee3,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_Exchange,computed,5a813ee48b7a8a01261c8300,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_timesfm-2_5_Solar,computed,0d171add1a61012fd312934a,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_ETTh1,computed,f62b4380475bd47be2cf0237,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_ETTh2,computed,4fb780e88648b6b218e8e89a,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_ETTm1,computed,bc2b9a1738fd81f8581fc5eb,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_ETTm2,computed,9a1dd068274a879c065be909,24.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_Electricity,computed,6498ae1f17191cbf29af3277,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_Weather,computed,a359d7f0a2e3bbe137a0e8da,16.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_Traffic,computed,829874985db301d1efb4ac3d,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_Exchange,computed,ee4c2d0ffe95b67d91816e2c,16.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex-2_Solar,computed,864f933f6cb4ced65c7606cd,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_ETTh1,computed,6bcda37b4970103cbcede59d,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_ETTh2,computed,a44256460181c61caff79040,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_ETTm1,computed,c4d7198cf48706da6fcc531c,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_ETTm2,computed,196062026633a2bdf1970f18,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_Electricity,computed,1ac4260ae7318af2888914fd,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_Weather,computed,cd1d84b8ae26265ac43e23a6,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_Traffic,computed,0fa2c1ff19bb5a1869673d5e,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_Exchange,computed,a2b402f5c4635d039c052be3,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_tirex_Solar,computed,983fad3aff0aa97b3a1a3896,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_ETTh1,computed,2fdeaa5ea9e0e7f425eb89de,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_ETTh2,computed,2cbf8a5f9e851a8c021ac455,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_ETTm1,computed,c56723ffc3348b87ec73e943,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_ETTm2,computed,40234c2345c94fabfe533bd6,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_Electricity,computed,1a8752cd158a23653d7f4e1b,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_Weather,computed,b20376491dacbae5b37f133f,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_Traffic,computed,6dfabc5acb5d57cd55fa5576,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_Exchange,computed,a859339768b921cd0e96c8ae,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_moirai-2_Solar,computed,835f3122f172e1a5c87fab10,8.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_ETTh1,computed,7c30ea6401ec3681779dc992,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_ETTh2,computed,b1196aa793e7a6d0baf0cfe7,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_ETTm1,computed,70ce8e4f765bd553ad9e5919,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_ETTm2,computed,52472da4510311e9937a6d63,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_Electricity,computed,7c0a8b8b794233e462c0e22f,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_Weather,computed,65d59b1dd201f0c6686542f1,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_Traffic,computed,5f31bf949d8dfaf3f10f79b7,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_Exchange,computed,98fc692afab29edd5507faa7,12.0,
+results/E1_general_benchmarks/full/manifest_pass1.json,results/E1_general_benchmarks/full/_ckpt/ltsf_seasonal-naive_Solar,computed,412ff83b83cb024d89a2041b,12.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partA_ci-proto,computed,cc8e89349583ed953df91a9b,29600.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partA_chronos-2,computed,20560e7eb6be9c3093d0104d,29600.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partA_timesfm-3,computed,8fde7ebf3061af2a72f0a52b,29600.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partA_timesfm-2_5,computed,28609f84d75b76e19c5805d0,29600.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partA_tirex-2,computed,21d9d3ac12436b364654ca3f,29600.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partA_tirex,computed,084fdce037293aba3c1690fb,29600.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partA_moirai-2,computed,c39fdee72f3189d5e9283ce8,29600.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partA_seasonal-naive,computed,97967c27d3e1603679f7492e,29600.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partA_naive,computed,ac15e12712c6c9f7ab3b03c2,29600.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partA_autotheta,computed,b64fc09e227241890ec3df6d,29600.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partB_ci-proto_2026-11-28,computed,1c0cd50fcb2f2bae562e8828,62100.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partB_chronos-2_2026-11-28,computed,b73250d884b2da2b223994cd,62100.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partB_timesfm-3_2026-11-28,computed,6a70a28f8e74de6e09694221,62100.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partB_timesfm-2_5_2026-11-28,computed,769a666c0714b24825592bc9,62100.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partB_tirex-2_2026-11-28,computed,24a86c3a9ecfbda813936cc6,62100.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partB_tirex_2026-11-28,computed,2e9da20c5e6d0da43c545f89,62100.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partB_moirai-2_2026-11-28,computed,906f6b21ebf7e99ffc780880,62100.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partB_seasonal-naive_2026-11-28,computed,dc043efd5bb6054b2ba4dd76,62100.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partB_naive_2026-11-28,computed,890a7fe1fedb3a0a5cffab7e,62100.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partB_autotheta_2026-11-28,computed,88dd6b10fe4ae3c5f8d8864b,62100.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partC_ci-proto,computed,8c32fc4026746d195d474a79,28.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partC_chronos-2,computed,ad02b1ea95f60eb34e487230,28.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partC_timesfm-3,computed,4e2848264b42811b36449366,28.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partC_timesfm-2_5,computed,1201af16a1e06f464f355522,28.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partC_tirex-2,computed,7736176e9b9bc89b56f35374,28.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partC_tirex,computed,26b5554d2706678576e24fb4,28.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partC_moirai-2,computed,7a5f3392f06efda62474c987,28.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partC_seasonal-naive,computed,04d11ebd601922fe39790b39,28.0,
+results/E2_leakage_control/full/manifest.json,results/E2_leakage_control/full/_ckpt/partC_naive,computed,60e0c96dbe3d32e55a76e9c7,28.0,
+results/E2_leakage_control_extra_seeds/full/manifest.json,results/E2_leakage_control_extra_seeds/full/_ckpt/partA_ci-proto,computed,393c7aeadd1b8925ce394482,59200.0,
+results/E2_leakage_control_extra_seeds/full/manifest.json,results/E2_leakage_control_extra_seeds/full/_ckpt/partA_timesfm-3,computed,ff74f94fe24a7a5396135681,59200.0,
+results/E2_leakage_control_extra_seeds/full/manifest.json,results/E2_leakage_control_extra_seeds/full/_ckpt/partA_chronos-2,computed,8e7e15a1280631d943e70341,59200.0,
+results/E2_leakage_control_extra_seeds/full/manifest.json,results/E2_leakage_control_extra_seeds/full/_ckpt/partA_tirex-2,computed,c2a58b085ce52425654ec7fa,59200.0,
+results/E2_leakage_control_extra_seeds/full/manifest.json,results/E2_leakage_control_extra_seeds/full/_ckpt/partA_seasonal-naive,computed,51ab74ee951d4ba6ca31e34e,59200.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_ci-proto,computed,02f82141b9cf33923a26fa80,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_ci-proto-cohort,computed,161f00e77ae3e5331778a540,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_chronos-2,computed,e8075e8afb26a58f6e683f01,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_timesfm-3,computed,415fd07bb14ce216cc957ef4,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_timesfm-2_5,computed,8136a108bd4172c96595ec92,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_tirex-2,computed,6d9b8163e60c1699389932d7,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_tirex,computed,08553998e29240cb3b0a2d40,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_moirai-2,computed,71e17a57117c30746214b962,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_lear,computed,9f7ea6b2623f813276fc9c9e,617918.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_lear-recal,computed,0b1f08327f831abbe277a36e,617918.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_gbm-quantile,computed,cae7d89a7114920a5c84df23,617918.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_nbeats,computed,633d71ab71149383f1373240,617918.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_autoets,computed,2eb43b84378e3d4aa0806dce,617918.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_autotheta,computed,069135867cd0c20feaf5d04f,617918.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_seasonal-naive,computed,e5e5ed54a7d277de411ddab5,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_naive,computed,31950f472c24baa7886a9d68,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/daily_historical-mean,computed,6cae14234a000bbebcf274a0,4303944.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_val_ci-proto,computed,fad34c99334fb0619d64557c,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_val_chronos-2,computed,3f91e5e235610bfc73bee3fa,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_val_timesfm-3,computed,c0c715f566a8e7f304e2e68c,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_val_timesfm-2_5,computed,c2b16a7b300999d9d2764287,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_val_tirex-2,computed,ddf39efbae8ed1843f018ea3,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_val_tirex,computed,d6e9f10c02e87b2d587dcf83,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_val_moirai-2,computed,3e5b4a1847a09a1a4c777d34,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_val_seasonal-naive,computed,ba39bf53c7c471f2ea8ce868,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_val_naive,computed,6914d522d912f84b77d51619,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_ci-proto,computed,56e229a7030817556f188522,69904.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_chronos-2,computed,5345bfb4c4911837c78b5e93,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_timesfm-3,computed,bf5230c4f846f4105b245323,52408.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_timesfm-2_5,computed,d9e52535122b64ac19573a7d,52408.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_tirex-2,computed,2182774a23dfb162dafbef12,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_tirex,computed,9347dee10f00ea9d161b0948,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_moirai-2,computed,1a006bbbe343ad9d5fbd6d1d,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_lear,computed,f9b56df91c8768a0b4b93d2b,49492.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_lear-recal,computed,12959d03b7c34ab73dc24139,49492.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_nbeats,computed,c895b1bbc7b9b35879d1fa17,49492.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_seasonal-naive,computed,6f5ef5636382cc444b453051,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/DE_test_naive,computed,69bf348dc41c0d8b825d6bb0,69904.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_val_ci-proto,computed,69530a5eb8e7daf292430d59,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_val_chronos-2,computed,955aacfa64bc1a3295afd71b,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_val_timesfm-3,computed,b4fd251e9f0374668627f6e5,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_val_timesfm-2_5,computed,18f5ccc9c4f8528a2312d07f,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_val_tirex-2,computed,1333a46e5bf46c123d2c3328,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_val_tirex,computed,05b2dbe8a831a64157be1cf4,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_val_moirai-2,computed,e503739e6544095556753c4c,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_val_seasonal-naive,computed,adbdcec4641ded44bb2562ac,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_val_naive,computed,81de607f738b2e3d15638366,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_ci-proto,computed,8b4163c60c7fd7566ca9ede9,69904.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_chronos-2,computed,d47f598f7b8b88a392f1738b,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_timesfm-3,computed,2ac35ae9a40c6fa0e72cc5fa,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_timesfm-2_5,computed,ba7b4f5f0f2e47f2f86b6a48,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_tirex-2,computed,6ba31d98954e1aa0d60e99eb,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_tirex,computed,9cf54d2dfe293ee133ade9f3,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_moirai-2,computed,4d80c36e8a51ba00314dbfe8,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_lear,computed,08d7a6ef59599db448e0ba2b,49492.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_lear-recal,computed,d3ba512fc72eff479d9af37f,49492.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_nbeats,computed,7a5933ce5627ccc855106daa,49492.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_seasonal-naive,computed,177eba97e8e557e8aaf74882,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/GB_test_naive,computed,0bc1b94a7d006a366bc6a7ae,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_val_ci-proto,computed,71544ae464a5320467f95493,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_val_chronos-2,computed,d884a7d3bd6fc0d9de53ebc0,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_val_timesfm-3,computed,765dea6ee9fc6fc1a9577742,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_val_timesfm-2_5,computed,a8a3f1f1af968c80c0abe7bb,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_val_tirex-2,computed,6f14d38fa92a79620a689a73,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_val_tirex,computed,941e08282d83be7305065c4a,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_val_moirai-2,computed,124add08d138cc98ca0379e2,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_val_seasonal-naive,computed,50cdb68645b608e7ff40ca3a,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_val_naive,computed,8e8789e2e910c75c5472f34b,177276.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_ci-proto,computed,8e81ef1da99cbdcb173c29e3,66988.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_chronos-2,computed,cbc61584bac914a394343f89,81488.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_timesfm-3,computed,f6f37239372acce9ad9dd307,52408.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_timesfm-2_5,computed,a6b19114bc848ab98804e10a,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_tirex-2,computed,e191cde0ef2148cdbb9aee83,96068.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_tirex,computed,2ee43247037c3ddeb0089912,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_moirai-2,computed,85cb11c18fdf4fbe175342e6,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_lear,computed,b33ed434feb3a7f0469cecb4,49492.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_lear-recal,computed,39534c5b209061d404212e3f,49492.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_nbeats,computed,c4682736280563b337aa4a31,49492.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_seasonal-naive,computed,43647c374090de7b8097de80,98984.0,
+results/E3_electricity_prices/full/manifest.json,results/E3_electricity_prices/full/_ckpt/ES_test_naive,computed,19992c81d8e8cd85f490c62e,98984.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/ci-proto_bike_sharing_uci_h24,computed,bbd734ef380c4a5312d7797c,416.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/ci-proto_bike_sharing_uci_h168,computed,e50c79f4ac7eb8a8518379c5,416.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/ci-proto_beijing_air_quality_h24,computed,69809309326f34d84ef4e49f,4368.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/ci-proto_beijing_air_quality_h168,computed,7e256de62e708288aa46178a,4368.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/chronos-2_bike_sharing_uci_h24,computed,6ac47320b4a7f40a9d3c5fa9,416.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/chronos-2_bike_sharing_uci_h168,computed,dd8292f919c0c34298cc0545,416.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/chronos-2_beijing_air_quality_h24,computed,78b6ef1ba02eca119da90816,4368.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/chronos-2_beijing_air_quality_h168,computed,902a9ffc18dcb41811699530,4368.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/tirex-2_bike_sharing_uci_h24,computed,fe9e2adbfd115a80147dda61,416.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/tirex-2_bike_sharing_uci_h168,computed,c483f52432bf4d8abe2e9c9b,416.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/tirex-2_beijing_air_quality_h24,computed,dc92e8a5636aa7c999c083fe,4368.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/tirex-2_beijing_air_quality_h168,computed,595ed9b49aace18dd9009148,4368.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/timesfm-3_bike_sharing_uci_h24,computed,acfdb3d195f42a08fee7759d,104.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/timesfm-3_bike_sharing_uci_h168,computed,6f0e1014668797472f42e4d5,104.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/timesfm-3_beijing_air_quality_h24,computed,e07a62272da1bff15447bbd4,1248.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/timesfm-3_beijing_air_quality_h168,computed,b9611f4a84ff3f77f32c825e,1248.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/timesfm-2_5_bike_sharing_uci_h24,computed,a17dde8eaf0bca9638e69e23,104.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/timesfm-2_5_bike_sharing_uci_h168,computed,bec372ec7362ce0da797a1f5,104.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/timesfm-2_5_beijing_air_quality_h24,computed,0bb75b9a957a697592a2b5dd,1248.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/timesfm-2_5_beijing_air_quality_h168,computed,a123e8b865b1d2272f4fc7d0,1248.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/tirex_bike_sharing_uci_h24,computed,d2c64040d6097bf8da77de34,104.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/tirex_bike_sharing_uci_h168,computed,661173fe1f15d1f969f343b3,104.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/tirex_beijing_air_quality_h24,computed,d074073c71bce75e0f161f4d,1248.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/tirex_beijing_air_quality_h168,computed,b64fd57a813de3ecf5b7da89,1248.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/moirai-2_bike_sharing_uci_h24,computed,f8594ca4147599639d58b02a,104.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/moirai-2_bike_sharing_uci_h168,computed,97c4f231df2a6090029da714,104.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/moirai-2_beijing_air_quality_h24,computed,5623e56c3a0e2a37c87055cb,1248.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/moirai-2_beijing_air_quality_h168,computed,52cda3ddaad8d5365fa263c9,1248.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/seasonal-naive_bike_sharing_uci_h24,computed,19422956e782a86a4353525d,104.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/seasonal-naive_bike_sharing_uci_h168,computed,7bb119bca259e9c20af23943,104.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/seasonal-naive_beijing_air_quality_h24,computed,57cb590f91882da19db5a211,1248.0,
+results/E4_covariates_calendar/full/manifest.json,results/E4_covariates_calendar/full/_ckpt/seasonal-naive_beijing_air_quality_h168,computed,eacc3876995af5c3fa47962d,1248.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_ci-proto_bike_sharing_uci_h24,computed,7211fbff88cefa995a4f6dee,260.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_ci-proto_bike_sharing_uci_h168,computed,b66ad77a515dec6679dbb979,260.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_ci-proto_beijing_air_quality_h24,computed,66da2a9d9003efc9287b6de7,3120.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_ci-proto_beijing_air_quality_h168,computed,59dfc0ea3add59c559ec068c,3120.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_chronos-2_bike_sharing_uci_h24,computed,1952e5dd1fb63d63eb954abf,260.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_chronos-2_bike_sharing_uci_h168,computed,aea9bae037aaed43c491b274,260.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_chronos-2_beijing_air_quality_h24,computed,6ecaeb95db1f32ad6f6ef03b,3120.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_chronos-2_beijing_air_quality_h168,computed,4533eb415b8ff028b55c9e6f,3120.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_tirex-2_bike_sharing_uci_h24,computed,4e12f78f8ab42fbadbc10836,260.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_tirex-2_bike_sharing_uci_h168,computed,d77aac847b24e0ead3cd0194,260.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_tirex-2_beijing_air_quality_h24,computed,8694b2f4ecdb0ff93c5860f4,3120.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,results/E4_covariates_calendar/full/_ckpt/preorigin_tirex-2_beijing_air_quality_h168,computed,fa98fced83bf461c27fc5a57,3120.0,
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""ci-proto"", ""dataset"": ""bike_sharing_uci"", ""horizon"": 24, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""ci-proto"", ""dataset"": ""bike_sharing_uci"", ""horizon"": 168, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""ci-proto"", ""dataset"": ""beijing_air_quality"", ""horizon"": 24, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""ci-proto"", ""dataset"": ""beijing_air_quality"", ""horizon"": 168, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""chronos-2"", ""dataset"": ""bike_sharing_uci"", ""horizon"": 24, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""chronos-2"", ""dataset"": ""bike_sharing_uci"", ""horizon"": 168, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""chronos-2"", ""dataset"": ""beijing_air_quality"", ""horizon"": 24, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""chronos-2"", ""dataset"": ""beijing_air_quality"", ""horizon"": 168, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""tirex-2"", ""dataset"": ""bike_sharing_uci"", ""horizon"": 24, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""tirex-2"", ""dataset"": ""bike_sharing_uci"", ""horizon"": 168, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""tirex-2"", ""dataset"": ""beijing_air_quality"", ""horizon"": 24, ""status"": ""ok"", ""reason"": """"}"
+results/E4_covariates_calendar/full/manifest_preorigin.json,,,,,"{""experiment"": ""E4P"", ""model"": ""tirex-2"", ""dataset"": ""beijing_air_quality"", ""horizon"": 168, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h60_ci-proto,reused,8d5fc196a4dada61c0a56e3d,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h60_chronos-2,reused,a23e4636f794b046b9357488,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h60_timesfm-3,reused,4c55e4ccdde61d86706b86f3,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h60_timesfm-2_5,reused,bd62b9315756b6f76fefb45d,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h60_tirex-2,reused,240e9f941f2d0d1aeb9b5a87,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h60_tirex,reused,865a4097f6ce655f2712f258,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h60_moirai-2,reused,d93ba5a93f7ecb368dfdb2b6,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h60_seasonal-naive,reused,3640a88b224fbe712c59d12e,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h1440_ci-proto,reused,26cb4e449defb8aaa60c98ed,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h1440_chronos-2,reused,a9e86e99af2cde0a62e7c318,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h1440_timesfm-3,reused,fff7556de2158093cf496c98,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h1440_timesfm-2_5,reused,8eb842b3eead472db545cad1,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h1440_tirex-2,reused,dd49ad3cab0a6feef5a2474b,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h1440_tirex,reused,8c523354059d0c2554db6792,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h1440_moirai-2,reused,b3db814d909a716f0cc4db05,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partA_h1440_seasonal-naive,reused,e5251e232ada3ed02c4ae462,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partB_ci-proto,reused,76e696d12735760dabc83ac2,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partB_chronos-2,reused,d6bbf38a6703fc3d851d8e89,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partB_timesfm-3,reused,cc9ef02b85a1ab7c8b8c3a95,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partB_timesfm-2_5,reused,0360dd25f626a7cf095f860a,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partB_tirex-2,reused,fab11ed35c3c9da7cf147a8b,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partB_tirex,reused,d16150283eed291b16cf83cc,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partB_moirai-2,reused,987f8b98ad06cb0df1d37f08,,
+results/E5_context_scaling/full/manifest.json,results/E5_context_scaling/full/_ckpt/partB_seasonal-naive,reused,04069ff42c06ba8ca9f75059,,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h60_ctx4096,computed,e6fbe614d8b7bf044751eccb,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h60_ctx8192,computed,f21b8d222054cffd1a119ff0,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h60_ctx16384,computed,17070e7f3fd722e4c3ca304f,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h60_ctx16385,computed,ff8792b7d0a148b35c459ec7,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h60_ctx32768,computed,7af7280793d72998682a6608,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h60_ctx65536,computed,2ed289abe925f9ce62e72632,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-standard_h60_ctx4096,computed,c11a477fe20ecfbd6a1c656e,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-standard_h60_ctx8192,computed,d9523a39925745457bd07f2d,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-standard_h60_ctx16384,computed,133e48caf332374d13059edc,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h60_ctx4096,computed,c9ab50abba74a108ce589a54,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h60_ctx8192,computed,f2f8aae81f3e66c1a52d8766,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h60_ctx16384,computed,79853ec93e8a7b96a55b314f,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h60_ctx16385,computed,7a60d5265482292e7fa6deb7,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h60_ctx32768,computed,d75d426ff34563a072b2e49a,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h60_ctx65536,computed,705c1e190b614371bc810f50,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h1440_ctx4096,computed,e56de1a0b7d7827743e13c60,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h1440_ctx8192,computed,397fda308e93618921a0812d,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h1440_ctx16384,computed,1434ce1472033a3384c38f2b,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h1440_ctx16385,computed,72020a8dd23a92c30529c14f,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h1440_ctx32768,computed,569428fc447bdef053673ef6,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-auto_h1440_ctx65536,computed,dd43e072ee43dc590f36913d,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-standard_h1440_ctx4096,computed,3f42153987e5426973a80f34,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-standard_h1440_ctx8192,computed,d1d353aca45174d6a845d439,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-standard_h1440_ctx16384,computed,0050ddf8a7b1f2efd7ea2721,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h1440_ctx4096,computed,75fb576d6c9f2658b72eee9e,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h1440_ctx8192,computed,0a214ef5e847b49a35a79cab,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h1440_ctx16384,computed,6b90cd8552c0812a455068b1,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h1440_ctx16385,computed,26d11a6a3affd7e9c45b961f,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h1440_ctx32768,computed,0e3d25f759490d987303e683,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ci-proto-long_h1440_ctx65536,computed,6e7e7425bb991aabc9d4bac4,20.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_h60_ctx8192,computed,d6613c17ee1b89e8d25b8de7,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_h60_ctx16384,computed,2989008e3df54619cb3b95bb,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_h60_ctx16385,computed,e80dc88fad7b70ac97f592d7,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_h60_ctx65536,computed,9da5b569fe12cc00662f2149,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-standard_h60_ctx8192,computed,3d538a6cd1066d5579f02723,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-standard_h60_ctx16384,computed,7547bb0a5359ef01a95a6e6c,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_h60_ctx8192,computed,e61a2eff8fba452a46b544f8,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_h60_ctx16384,computed,23120b9d60e6fc3ff270da04,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_h60_ctx16385,computed,4f42b917d586cbc95e2762ee,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_h60_ctx65536,computed,8a0dc2e22b95520fa37ede58,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_h1440_ctx8192,computed,16bb006d77c3625c6c92c901,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_h1440_ctx16384,computed,23da9cc81f39f5079a7989ee,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_h1440_ctx16385,computed,acff5d27acfc57674660379e,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_h1440_ctx65536,computed,de2e9b8428bff5190d675632,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-standard_h1440_ctx8192,computed,f8f05d76ca5e39404138b648,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-standard_h1440_ctx16384,computed,44521bfcfc8c37e4a886f930,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_h1440_ctx8192,computed,56b3c0b93f55f876bf96d652,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_h1440_ctx16384,computed,1f193d53334578e2d82a8272,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_h1440_ctx16385,computed,ad6adb9fd412c268a4ed5101,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_h1440_ctx65536,computed,9ba35f2f64efe2ecbd6fbd6f,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_Sub_metering_3_h60_ctx8192,computed,74993e09542ce2cb35add34f,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_Sub_metering_3_h60_ctx16384,computed,d5dddb3b4e7e39a4ab351da8,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_Sub_metering_3_h60_ctx16385,computed,541b80be85fcd64e835fd4f1,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_Sub_metering_3_h60_ctx65536,computed,805f14cfd885d50f57732d2b,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-standard_Sub_metering_3_h60_ctx8192,computed,7c71ba98b7e06217e2a08b44,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-standard_Sub_metering_3_h60_ctx16384,computed,2f63d57cb634ad2c2928b4cb,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_Sub_metering_3_h60_ctx8192,computed,03e37965068cc9e8777b2895,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_Sub_metering_3_h60_ctx16384,computed,2d386bf7a54debc5d3429812,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_Sub_metering_3_h60_ctx16385,computed,c8abee3c708e1c20c5db1dc5,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_Sub_metering_3_h60_ctx65536,computed,337b4b287e0c47d941a0cabb,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_Sub_metering_3_h1440_ctx8192,computed,b8cef19aba5f2dee02f41fd9,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_Sub_metering_3_h1440_ctx16384,computed,5ea0b8802649238b579c443c,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_Sub_metering_3_h1440_ctx16385,computed,d498f185fea51935ca70928d,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-auto_Sub_metering_3_h1440_ctx65536,computed,0ee0867a04cab72491c551c0,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-standard_Sub_metering_3_h1440_ctx8192,computed,a3a4599a38ed223300c6e3c8,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-standard_Sub_metering_3_h1440_ctx16384,computed,4f34b5b1736bfe70570bfde6,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_Sub_metering_3_h1440_ctx8192,computed,d6e3bdf1f9d41a8a964d4341,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_Sub_metering_3_h1440_ctx16384,computed,c0284d52bc8672f4bb798a84,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_Sub_metering_3_h1440_ctx16385,computed,56b5393d8e53b63a06d087ad,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,results/E5_context_scaling/full/_ckpt/focused_ext_ci-proto-long_Sub_metering_3_h1440_ctx65536,computed,c5396c72b4c21417b4a42d13,60.0,
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 4096, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 32768, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 4096, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 16385, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 32768, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 65536, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 4096, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 32768, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 4096, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 32768, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 4096, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 16385, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 32768, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 65536, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 4096, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 32768, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 16385, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 65536, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 16385, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 65536, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""auto"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 16385, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""standard"", ""context"": 65536, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 60, ""policy"": ""long"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""auto"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 16385, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""standard"", ""context"": 65536, ""status"": ""unsupported"", ""reason"": ""standard checkpoint context_len 16,384""}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 8192, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 16384, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 16385, ""status"": ""ok"", ""reason"": """"}"
+results/E5_context_scaling/full/manifest_checkpoint_controls.json,,,,,"{""experiment"": ""E5F"", ""horizon"": 1440, ""policy"": ""long"", ""context"": 65536, ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/ci-proto,computed,c1ca0e13765daa7e65ec9ea5,504.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/chronos-2,computed,b70b4a3b625f82d55516dd76,504.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/timesfm-3,computed,42d7a63a0806b03b3ae03c27,504.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/timesfm-2_5,computed,e5a72098bd86694fc01a24b4,504.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/tirex-2,computed,fac9662dda0c73299c438dca,504.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/tirex,computed,41ae06d24682c613a7fc7821,504.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/moirai-2,computed,5abb6fa21ae4e2edfca9873c,504.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/lstm,computed,a83bfa74a30b327b6fc0f65d,1080.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/patchtst,computed,f9fef83145c6fd71390a73e9,1080.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/nbeats,computed,fbfd1571cef2cfb801997895,1080.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/gbm-quantile,computed,75d34e5ece320a19dde6e110,1080.0,
+results/E6_data_scarcity/full/manifest.json,results/E6_data_scarcity/full/_ckpt/seasonal-naive,computed,d69637118e63674489fab886,504.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-nocal_ctx120_nocal,computed,2bcd0681c38372924ea3cbf6,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-long_matched0_2,computed,d8bd045d7455b47b4fd2afe8,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-long_matched0_4,computed,a3111a600d63e8ea10c0c82c,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-long_matched0_6,computed,10a4d61246b329c7efb4a0f5,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-long_matched0_8,computed,30b1d33bd5fd9ce708d7c191,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-long_matched1_0,computed,55b424fc40ceab4eb1762df1,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-long_full,computed,2b8209b4b755974c1ab7fcb7,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-standard_matched0_2,computed,5b24f0b996d66f74af15553a,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-standard_matched0_4,computed,e878547365b879d8b5d7a2d3,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-standard_matched0_6,computed,2c929ea9c260a31e17b66e77,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,results/E6_data_scarcity/full/_ckpt/matched_ci-proto-standard_matched0_8,computed,4f049f19abf3a87fec62c253,72.0,
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-nocal"", ""condition"": ""ctx120_nocal"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-long"", ""condition"": ""matched0.2"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-long"", ""condition"": ""matched0.4"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-long"", ""condition"": ""matched0.6"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-long"", ""condition"": ""matched0.8"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-long"", ""condition"": ""matched1.0"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-long"", ""condition"": ""full"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-standard"", ""condition"": ""matched0.2"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-standard"", ""condition"": ""matched0.4"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-standard"", ""condition"": ""matched0.6"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-standard"", ""condition"": ""matched0.8"", ""status"": ""ok"", ""reason"": """"}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-standard"", ""condition"": ""matched1.0"", ""status"": ""unsupported"", ""reason"": ""standard checkpoint, history up to 17544 > 16,384""}"
+results/E6_data_scarcity/full/manifest_matched.json,,,,,"{""experiment"": ""E6M"", ""model"": ""ci-proto-standard"", ""condition"": ""full"", ""status"": ""unsupported"", ""reason"": ""standard checkpoint, history up to 34992 > 16,384""}"
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/tta_default,computed,d6dbfe77e816d4fb05b54541,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/tta_postprocess=False,computed,29e9cb2c9ea64ecfec7be1f6,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/tta_tta_diff=False,computed,c1218ddbfc0481d0987cada7,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/tta_tta_running_totals=False,computed,62cca6588037c5d88dd5bf45,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/tta_tta_sign_flip=False,computed,9f02c90fdc6cc2cb8a7d64e0,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/tta_target_encode_categoricals=False,computed,ea1a666f949cbe8d165e18f5,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/tta_clip_nonnegative=False,computed,6fccff84adbb81ba7b813654,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/tta_integer_round=False,computed,8dea03946a8d45433ec642d8,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/tta_calendar_covariates=False,computed,9a090a610c9f2071e58322f8,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/tta_bfloat16=False,computed,addfaf01b3659071757782a4,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/mode_ci-proto-joint,computed,efb1839527c4584b63afa5d1,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/mode_ci-proto-cohort,computed,906e776207e54339036fecb1,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/mode_ci-proto-indep,computed,0641c837eb4dee83d1bcf92f,1020.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_ci-proto__synthetic_suite,computed,9c363f6da7bac019f8000010,1280.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_ci-proto__ember_daily,computed,012f23a1413df89cb6f0c81c,3680.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_ci-proto__ETTh1,computed,ca96cb368616729117799c75,1120.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_ci-proto__beijing_air_quality,computed,d948f88870e8ad7e9181f971,1920.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_ci-proto__bike_sharing_uci,computed,4e598ae42abe647719e3dd6c,160.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_chronos-2,computed,c3a0d068ae48dd8c0331bac5,8160.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_timesfm-3,computed,46133f0bcb359f29531d7c82,8160.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_timesfm-2_5,computed,55529cb5935b42f5d92719eb,8160.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_tirex-2,computed,06892bd06aa9a4f08779c28c,8160.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_tirex,computed,aac91803670e58c0789792cb,8160.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_moirai-2,computed,8c57bff8cb6b5ef3ae316843,8160.0,
+results/E7_ablations_robustness/full/manifest.json,results/E7_ablations_robustness/full/_ckpt/missing_seasonal-naive,computed,528d7b5c4c6a813ac8875eee,8160.0,
+results/E7_ablations_robustness/full/manifest_categorical.json,results/E7_ablations_robustness/full/_ckpt/categorical_cat_default,computed,f891cea41dd7797fe3554840,20.0,
+results/E7_ablations_robustness/full/manifest_categorical.json,results/E7_ablations_robustness/full/_ckpt/categorical_cat_noenc,computed,5cd70060471d9a6973578978,20.0,
+results/E7_ablations_robustness/full/manifest_categorical.json,results/E7_ablations_robustness/full/_ckpt/categorical_numeric,computed,de3087fe529f8d43d330efa1,20.0,
+results/E7_ablations_robustness/full/manifest_categorical.json,,,,,"{""experiment"": ""E7CAT"", ""variant"": ""cat_default"", ""status"": ""ok"", ""reason"": """"}"
+results/E7_ablations_robustness/full/manifest_categorical.json,,,,,"{""experiment"": ""E7CAT"", ""variant"": ""cat_noenc"", ""status"": ""ok"", ""reason"": """"}"
+results/E7_ablations_robustness/full/manifest_categorical.json,,,,,"{""experiment"": ""E7CAT"", ""variant"": ""numeric"", ""status"": ""ok"", ""reason"": """"}"
+results/E7_ablations_robustness/full/manifest_controls.json,results/E7_ablations_robustness/full/_ckpt/control_null_patch,computed,71d08c72de45c751f2d6d20a,1020.0,
+results/E7_ablations_robustness/full/manifest_controls.json,results/E7_ablations_robustness/full/_ckpt/control_default_rerun,computed,5f1a58cbc1a50b7fa186686b,1020.0,
+results/E7_ablations_robustness/full/manifest_controls.json,,,,,"{""experiment"": ""E7C"", ""variant"": ""null_patch"", ""status"": ""ok"", ""reason"": """"}"
+results/E7_ablations_robustness/full/manifest_controls.json,,,,,"{""experiment"": ""E7C"", ""variant"": ""default_rerun"", ""status"": ""ok"", ""reason"": """"}"
+results/E8_efficiency/full/manifest.json,results/E8_efficiency/full/_ckpt/ci-proto,reused,c1ca0e13765daa7e65ec9ea5,,
+results/E8_efficiency/full/manifest.json,results/E8_efficiency/full/_ckpt/chronos-2,reused,b70b4a3b625f82d55516dd76,,
+results/E8_efficiency/full/manifest.json,results/E8_efficiency/full/_ckpt/timesfm-3,reused,42d7a63a0806b03b3ae03c27,,
+results/E8_efficiency/full/manifest.json,results/E8_efficiency/full/_ckpt/timesfm-2_5,reused,e5a72098bd86694fc01a24b4,,
+results/E8_efficiency/full/manifest.json,results/E8_efficiency/full/_ckpt/tirex-2,reused,fac9662dda0c73299c438dca,,
+results/E8_efficiency/full/manifest.json,results/E8_efficiency/full/_ckpt/tirex,reused,41ae06d24682c613a7fc7821,,
+results/E8_efficiency/full/manifest.json,results/E8_efficiency/full/_ckpt/moirai-2,reused,5abb6fa21ae4e2edfca9873c,,
+results/E10_gift_eval/full/tirex2_matched/identity.json,E10 matched TiRex-2 configurations,computed,c0362170341b5391,97.0,

@@ -101,10 +101,10 @@ GB,Moirai-2,moirai-2,40,validation-selected (saved file),408,"408,full",True
 GB,NBEATS,nbeats,4,fixed policy (no validation),full,full,True
 GB,NBEATS,nbeats,24,fixed policy (no validation),full,full,True
 GB,NBEATS,nbeats,40,fixed policy (no validation),full,full,True
-GB,Naive,naive,4,validation-selected (saved file),1624,"1624,full",True
+GB,Naive,naive,4,validation-selected (saved file),152,"152,full",True
 GB,Naive,naive,24,validation-selected (saved file),600,"600,full",True
 GB,Naive,naive,40,validation-selected (saved file),24,"24,full",True
-GB,SeasonalNaive,seasonal-naive,4,validation-selected (saved file),24,"24,full",True
+GB,SeasonalNaive,seasonal-naive,4,validation-selected (saved file),88,"88,full",True
 GB,SeasonalNaive,seasonal-naive,24,validation-selected (saved file),24,"24,full",True
 GB,SeasonalNaive,seasonal-naive,40,validation-selected (saved file),24,"24,full",True
 GB,TiRex,tirex,4,validation-selected (saved file),2008,"2008,full",True
