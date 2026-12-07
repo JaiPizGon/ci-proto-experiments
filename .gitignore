@@ -14,3 +14,7 @@ results_summary.tar.gz
 # unsubmitted manuscript
 paper/
 
+ci-proto-*.tar.gz
+ci-proto-*.bundle
+ci-proto-checksums.txt
+/RUN_RECORD.md

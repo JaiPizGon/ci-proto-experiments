@@ -1,71 +1,55 @@
 # Provenance and reproducibility scope
 
-What is known, and not known, about the code and data behind the reported results (`reference_results/`, `docs/RESULTS.md`).
+What is known about the code, data, models and hardware behind the reported results (`reference_results/`,
+`docs/RESULTS.md`), and what is not.
 
 ## Run record
 
-**Reported values** (`reference_results/`, `docs/RESULTS.md`). Commit hashes are the ones stored in the run manifests. They
-belong to the development history, which is not part of this repository.
-
-| Runs | Manifest date | Code snapshot | Configuration | Output directory |
-|---|---|---|---|---|
-| E1-E10 main | 2026-11-22 to 2026-11-27 | not recorded | `configs/experiments.yaml`, profile `full` | `results/<experiment>/full/` |
-| E6 checkpoint controls | 2026-11-30 | `a93254d0e9`, modified tree | `experiments.yaml` + control settings (hash `84907e0c5909ba98`) | `results/E6_data_scarcity/full/` |
-| E4 pre-origin noise | 2026-11-30 | `db3228203b`, clean (two checkpoints from a modified tree) | same (hash `7666c26d78a56af0`) | `results/E4_covariates_calendar/full/` |
-| E7 controls | 2026-11-30 | `db3228203b`, clean | same (hash `0a677207b66ca46c`) | `results/E7_ablations_robustness/full/` |
-| E5 checkpoint controls | 2026-11-30 | `db3228203b`, clean (part F from a modified tree) | same (hash `a6032a77bc027c21`) | `results/E5_context_scaling/full/` |
-| E2 seeds 5-14 | 2026-11-30 | `913578a937`, clean | same (hash `4e3146770618ff59`) | `results/E2_leakage_control_extra_seeds/full/` |
-| E10 matched TiRex-2 | 2026-11-29/30 | not recorded (weight and recipe hashes stored) | `envs/tirex2gift/run_matched.py` | `results/E10_gift_eval/full/tirex2_matched/` |
-
-The control settings are now part of `configs/experiments.yaml`. The control outputs were written to a separate directory
-on the experiment machine; the last column is where the current workflow writes them.
-
-**Analysis check.** `analysis/run_analysis.py` regenerates `reference_results/` from the saved outputs above
-(numeric values equal to a relative tolerance of 1e-9). No model was run in this check.
-
-**Full run from a fresh clone.** To be completed by the author from the `manifest.json` files of that run:
+All reported values come from one run of `bash run_all.sh all`. Its full record is
+[`reference_results/RUN_RECORD.md`](reference_results/RUN_RECORD.md).
 
 | Field | Value |
 |---|---|
-| Start and end date | TODO |
-| Code snapshot (commit, clean or modified) | TODO |
-| Configuration (file and hash) | TODO |
-| Results location | TODO |
-| Agreement with `reference_results/` | TODO |
+| Dates | Inference 2026-12-01 11:42 to 2026-12-04 06:41 (CET); analysis on 2026-12-04 |
+| Code snapshot | Local commit `b9e581d`, tree `308e9f8`, clean working tree in every run manifest |
+| Configuration | `configs/experiments.yaml`, sha256 `a5c037ae…ce540`, profile `full` |
+| Hardware | NVIDIA GeForce RTX 4070 Ti (12 GB), driver 595.99.02, Ubuntu (Linux 7.0.0, x86_64) |
+| Software | Python 3.12.12, torch 2.14.1 + CUDA 13.0 (locked in `uv.lock`), continuousintelligence 0.1.1 |
+| Stages | All 17 inference stages finished; E1 and E10 needed their retry pass for failed tasks |
+| Results | `results/<experiment>/full/` on the run machine; compact tables in `reference_results/` |
+
+**Code.** The snapshot tree equals this repository's code plus 85 files of an earlier version that were present in the run
+folder (`revision/`, `revision_report/`, `analysis/revision/`, older `scripts/`, `configs/revision_v1.yaml`,
+`analysis/reanalyze.py`, `docs/PROTOCOL_CHANGES.md`, `docs/RESULTS.html`) and two executable-bit changes. None of those files
+is called by `run_all.sh`, `run_paper.sh` or `analysis/run_analysis.py`. All code and configuration files are identical; since
+the run, only the documentation, `.gitignore` and `reference_results/` have changed. The snapshot is kept by the author as a
+git bundle (`ci-proto-code.bundle`).
 
 ## Models
 
-Every model is pinned to a Hub commit in `configs/experiments.yaml`, and the pin is enforced at load time. For the
-reported values, ci-proto and TiRex-2-gifteval-zs were loaded at their pinned commits. The other comparison models were
-not yet pinned at load time. The local Hub cache held only the pinned commit for each of them, except TimesFM-3: the E2
-seeds 5-14 resolved to a newer commit (`297aa8f`) with the same `config.json` and `model.safetensors`.
+Every model is pinned to a Hub commit in `configs/experiments.yaml`, and the pin is enforced at load time. The run manifests
+record the commit actually loaded, and it matches the pin for every model: ci-proto `ee30313`, Chronos-2 `29ec376`,
+TimesFM-3 `43046b8`, TimesFM-2.5 `1d95242`, TiRex-2 `3526361`, TiRex `43ebaaf`, Moirai-2 `30f43ff`; the matched E10 run uses
+TiRex-2-gifteval-zs `c94872d`.
 
-## Code
+## Data (`reference_results/data_sha256.txt`)
 
-- The code commit of the reported main E1-E10 runs (22-27 Nov 2026) was not recorded. This commit's code is therefore
-  not a proven copy of what ran.
-- The control runs (E2 seeds 5-14, E4 pre-origin noise, E5 and E6 checkpoint controls, E7 controls, matched TiRex-2) ran
-  on 29-30 Nov 2026. 43 of their 103 checkpoints (E5 controls 30, E6 11, E4 2) were written by a working tree with
-  uncommitted changes. The matched TiRex-2 run stored weight and recipe hashes but no commit.
-- `run_paper.sh` runs all of these as one workflow, and new runs record the commit, locks, environment, models and data.
+All inputs were downloaded once, on 2026-12-01, before the first experiment, and hashed after the download. Every experiment
+read the same files.
 
-Numerical evidence that the code reproduces the saved values is limited to E5 (the released-policy cells agree to 1e-16)
-and E7 (a second run of the default differs by 0.02-0.17 % in mean SQL on the four non-Ember sets). GPU inference is not
-bit-exact across hardware and drivers.
+- The Ember daily prices end on 2026-11-28 (E2B post-release window 2026-11-13 to 28).
+- The GIFT-Eval data are pinned to Hub revision `3084173`, and the official fev-bench tables to `autogluon/fev@da88751`.
+- The fev-bench task list and the official GIFT-Eval result tables are read from their projects' current versions.
 
-## Data (`reference_results/data_hashes.csv`)
+Ember, FRED and the leaderboards change over time, so a new download can shift E2B, E3, E7, E9 and the leaderboard ranks.
+Saved forecasts, checkpoints and the downloaded files are archived by the author and not distributed.
 
-Hashes were computed on 2026-11-30 from the files used. The inputs were not hashed at run time.
+## Reproducibility
 
-- **Ember daily prices come from two downloads.** E3 daily uses the one of 2026-11-15 (`ember_daily.previous.csv`); the
-  E2B window uses the one of 2026-11-26 (`ember_daily.csv`). Ember revised 1,245 overlapping prices in between.
-- **E7 mixes both.** Seven Ember variants were scored on the later download and their references on the earlier one. The
-  analysis rejects those 14 contrasts. `reference_results/e7_ember_same_download.csv` has the same-download values. With
-  a single download, as in a fresh run, all contrasts are testable.
-- FRED (E9) and Ember hourly (E3) come from the 2026-11-15 downloads.
-
-Ember and the leaderboards change over time, so a new download can shift E2B, E3 and E7. Saved forecasts, checkpoints and
-the Ember files are not distributed.
+- GPU inference is not bit-exact across hardware and drivers. Within this run, the auto-policy cells of E5 part F agree with
+  part A to 1.1e-4 MASE.
+- `analysis/run_analysis.py` regenerates `reference_results/` from the saved outputs in minutes; the inference takes about
+  three days on the hardware above.
 
 ## Analysis
 
